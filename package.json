@@ -1,0 +1,17 @@
+{
+  "name": "lumen-plugin-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Starter template for lumen audit-rule plugins.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test lumen-rules.test.mjs"
+  },
+  "dependencies": {
+    "@lumen-seo/audit": "^0.3.0"
+  }
+}
